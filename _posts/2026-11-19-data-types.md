@@ -121,4 +121,4 @@ While individual decisions may seem minor, their effects can accumulate across l
 
 **How do you approach data representation in your projects?** Have you experienced improvements in memory consumption or pipeline performance by choosing more appropriate data types? Share your experience in the comments!
 
-If you enjoy discussing data engineering, data science, analytics, and AI-driven data systems, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/nmhahn/).
+If you enjoy discussing data engineering, data science, analytics, and AI-driven data systems, feel free to connect with me on **[*LinkedIn*](https://www.linkedin.com/in/nmhahn/)**.

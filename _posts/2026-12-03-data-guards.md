@@ -10,7 +10,7 @@ Data quality is often treated purely as a technical challenge: removing duplicat
 Reliable data is not necessarily trusted data because genuine confidence requires evidence, context, transparency, and ways for people to validate what they see. In modern data platforms, where information flows across multiple pipelines, teams, and business domains before reaching a decision-maker, bridging this divide requires intentional design mechanisms known as **data guards**.
 
 > **Note:** The ideas in this article are inspired by a 2024 paper on how teams establish trust in data. <br>
-> **[Data Guards: Challenges and Solutions for Fostering Trust in Data](https://arxiv.org/abs/2407.14042)**
+> **[*Data Guards: Challenges and Solutions for Fostering Trust in Data*](https://arxiv.org/abs/2407.14042)**
 
 
 ## The Anatomy of Data Trust
